@@ -1,0 +1,91 @@
+*{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    list-style-type: none;
+    text-decoration: none;
+}
+body {
+    background-image: url('../img/farmaciaJS.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'IBM Plex Mono', monospace;
+}
+.divConteudo{
+    /* border: 1px solid #d1d1d1; */
+    padding: 2em 1.5em;
+    border-radius: .4em;
+    background-color: rgba(26, 26, 26, 0.2);
+}
+h1{
+    font-size: 5em;
+    font-weight: bold;
+    color: #d1d1d1;
+    text-shadow: 
+    0 0 5px rgba(0,0,0,0.6),
+    0 0 10px rgba(0,0,0,0.7),
+    0 0 20px rgba(0,0,0,0.9);
+}
+.divInput{
+    
+    margin-block: 1em;
+}
+label{
+    color: #d1d1d1;
+    font-size: 1.7em;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+input{
+    padding: .4em;
+    border-radius: .4em;
+}
+input:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(0, 255, 136, 0.6);
+}
+button {
+    padding: .6em 1em;
+    border-radius: .4em;
+    background-color: #00ff88;
+    color: #0d0d0d;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+button:hover {
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.8);
+}
+.divRes{
+    /* border: 1px solid #d1d1d1; */
+    display: none;
+    margin-top: 1.2em;
+    padding: 2em 1.5em;
+    border-radius: .4em;
+    background-color: rgba(26, 26, 26, 0.5);
+}
+.res1, .res2, .res3{
+    margin-block: .6em;
+    font-size: 2em;
+    font-weight: 100;
+    color: #d1d1d1;
+    text-shadow: 
+    0 0 5px rgba(0,0,0,0.6),
+    0 0 10px rgba(0,0,0,0.7),
+    0 0 20px rgba(0,0,0,0.9);
+}
+.medicamentoCor, .precoCor{
+    color: #00ff88;
+}
+.erro {
+    color: #ff4d4d;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
